@@ -97,13 +97,3 @@ $$
     \int_0^{\infty} x^3e^{-x^2}dx = 0 + \frac{1}{2} = \boxed{\frac{1}{2}}
 $$
 ```
-
-```{exercise}
-:label: Exercise6
-$\int_{x=-\infty}^{\infty} x^2 e^{-x^2} dx$
-```
-```{solution} Exercise6
-:label: Solution6
-:class: dropdown
-$\frac{3\sqrt{\pi}}{8}$
-```
