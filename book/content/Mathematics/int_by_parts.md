@@ -55,33 +55,47 @@ $0$
 
 ```{exercise}
 :label: Exercise4
-$\int_{x=-\infty}^{\infty} x^2 e^{-x^2} dx$
+$\int_{x=0}^{\infty} x e^{-x^2} dx$
 ```
+```{hint}
+:class: dropdown
+Try u-substitution here.
+```
+
 ```{solution} Exercise4
 :label: Solution4
 :class: dropdown
 $\frac{1}{2}$  
 
-Choose $v(x) = e^{-x^2}$ such that $v'(x) = -2x e^{-x^2}$.  
-As $u(x)v'(x) = x e^{-x^2}$, we find  $u(x) = -1/2$ and  $u'(x) = 0$.  
-So, we can now write $\int_{0}^{\infty} x e^{-x^2} dx= [-1/2 e^{-x^2}]_{0}^{\infty} - \int_{0}^{\infty}  0 dx = [0 + 1/2] = 1/2$.
+
+Substitute $u = x^2$, so $du = 2x dx$:
+
+$$
+    \int_0^{\infty} xe^{-x^2}dx = \frac{1}{2}\int_0^{\infty} e^{-u}du = \frac{1}{2}\left[-e^{-u}\right]_0^{\infty} = \boxed{\frac{1}{2}}
+$$
+
 ```
 
 ```{exercise}
 :label: Exercise5
-$\int_{x=-\infty}^{\infty} x^2 e^{-x^2} dx$
+$\int_{x=0}^{\infty} x^3 e^{-x^2} dx$
 ```
 ```{solution} Exercise5
 :label: Solution5
 :class: dropdown
 $\frac{1}{2}$  
 
-Choose $v(x) = e^{-x^2}$ such that $v'(x) = -2x e^{-x^2}$.  
-As $u(x)v'(x) = x^3 e^{-x^2}$, we find  $u(x) = -x^2/2$ and  $u'(x) = -x$.  
-So, we can now write 
-$\int_{0}^{\infty} x^3 e^{-x^2} dx= [x^2e^{-x^2}/2]_{0}^{\infty} - \int_{0}^{\infty} -x e^{-x^2} dx$.  
-The first term equals zero (verify yourself).  
-Hence,  $\int_{0}^{\infty} x^3 e^{-x^2} dx =  \int_{0}^{\infty} x e^{-x^2} dx$ = 1/2 (which we know from d).
+Use integration by parts with $u = x^2$ and $dv = xe^{-x^2}dx$, so $du = 2x dx$ and $v = -\tfrac{1}{2}e^{-x^2}$:
+
+$$
+    \int_0^{\infty} x^3e^{-x^2}dx = \left[-\frac{x^2}{2}e^{-x^2}\right]_0^{\infty} + \int_0^{\infty} xe^{-x^2}dx
+$$
+
+The boundary term vanishes, and the remaining integral is exactly the result from {numref}`Exercise4`:
+
+$$
+    \int_0^{\infty} x^3e^{-x^2}dx = 0 + \frac{1}{2} = \boxed{\frac{1}{2}}
+$$
 ```
 
 ```{exercise}
