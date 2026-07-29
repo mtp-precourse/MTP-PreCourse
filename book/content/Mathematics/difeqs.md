@@ -136,7 +136,7 @@ $\frac{d^2b}{dt^2} = \frac{db}{dt} + Ct$
 
 ```{hint}
 :class: dropdown
-Split the solution into homogenous and particular parts.
+Split the solution into homogeneous and particular parts.
 ```
 
 ```{solution} ExerciseI2ODE
