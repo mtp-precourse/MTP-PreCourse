@@ -23,6 +23,8 @@ frameborder="0" allowfullscreen></iframe>
 
 ## Exercises
 
+Solve the following integrals given that $\int_{x=-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}$
+
 ```{exercise}
 :label: Exercise1
 $\int_{x=-\infty}^{\infty} x e^{-x^2} dx$
