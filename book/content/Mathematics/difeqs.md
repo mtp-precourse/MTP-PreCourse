@@ -43,6 +43,7 @@ $b(t) =  Ct + C_1$, with $C_1$ a constant of integration.
 ### Video on Separable Differential Equations:
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-6nl3kJWlXw?si=gu5yMEA7wZqfgDMT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
 ### Exercise
 
 ```{exercise}
@@ -58,7 +59,7 @@ $b(t) = C_1 e^{Ct}$, with $C_1$ a constant of integration.
 ## First-Order Linear ODEs
 
 ### Video on First-Order Linear ODEs:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-6nl3kJWlXw?si=gu5yMEA7wZqfgDMT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sOwQ1_H6FWw?si=6_vbimIPZQ097rSR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Exercise
 
